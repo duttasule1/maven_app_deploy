@@ -24,6 +24,6 @@
     
   </dependencies>
   <build>
-    <finalName>MyApp</finalName>
+    <finalName>MyApp1</finalName>
   </build>
 </project>
